@@ -19,5 +19,7 @@ links:
     label: E-mail
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/stanislavvalasek/
+  - icon: brands/x
+    url: https://x.com/valasek
   - icon: brands/github
     url: https://github.com/valasek
