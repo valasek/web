@@ -20,7 +20,7 @@
     "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "hono": "^4.13.26",
-    "pagefind": "^1.5.2",
+    "pagefind": "^1.6.0",
     "preact": "^10.29.8",
     "tailwindcss": "^4.3.3",
     "turndown": "^7.2.4",
